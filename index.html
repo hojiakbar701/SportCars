@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SportCar Showcase</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Navbar -->
+  <header>
+    <nav class="navbar container">
+      <div class="logo">Sport<span>Cars</span></div>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#models">Models</a></li>
+        <li><a href="#info">Information</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <div class="menu-toggle" id="menu-toggle">☰</div>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="home" class="hero">
+    
+    <div class="overlay">
+        <img src="images/bmw.jpg" alt="" class="hero">
+    </div>
+    <div class="hero-content">
+      <h1>Experience the Power of <span>Supercars</span></h1>
+      <p>Luxury • Speed • Innovation</p>
+      <a href="#models" class="btn">Explore Models</a>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about" class="about container">
+    <div class="about-img">
+      <img src="images/jesko.jpg" alt="Supercar" />
+    </div>
+    <div class="about-text">
+      <h2>About Us</h2>
+      <p>
+        We bring you the world’s most luxurious and high-performance sportscars. 
+        Designed with precision, engineered for speed, and crafted for those 
+        who demand the extraordinary.
+      </p>
+    </div>
+  </section>
+
+  <!-- Models -->
+  <section id="models" class="models">
+    <h2 class="section-title">Our Models</h2>
+    <div class="models-grid container">
+      <div class="card">
+        <img src="images//aventador.webp" alt="Car 1" />
+        <h3>Lamborghini Aventador</h3>
+        <p>$450,000</p>
+      </div>
+      <div class="card">
+        <img src="images/image.png" alt="Car 2" />
+        <h3>Ferrari SF90</h3>
+        <p>$520,000</p>
+      </div>
+      <div class="card">
+        <img src="images//porsche-911-turbo-s-gebraucht-dq60mk-37.webp" alt="Car 3" />
+        <h3>Porsche 911 Turbo</h3>
+        <p>$210,000</p>
+      </div>
+      <div class="card">
+        <img src="images/bugatti.jpg" alt="Car 4" />
+        <h3>Bugatti Chiron</h3>
+        <p>$3,000,000</p>
+      </div>
+      <div class="card">
+        <img src="images/mclaren.jpg" alt="Car 5" />
+        <h3>McLaren 720S</h3>
+        <p>$300,000</p>
+      </div>
+      <div class="card">
+        <img src="images/audi.jpg" alt="Car 6" />
+        <h3>Audi R8</h3>
+        <p>$170,000</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Information -->
+  <section id="info" class="info container">
+    <h2 class="section-title">Performance Information</h2>
+    <h1 class="jesko">Koenigsegg Jesko</h1>
+    <img src="images/jesko.jpg" alt="" class="amg">
+    <div class="info-grid">
+      <div class="info-box">
+        <h3>Top Speed</h3>
+        <p>420 km/h</p>
+      </div>
+      <div class="info-box">
+        <h3>Horsepower</h3>
+        <p>1,500 HP</p>
+      </div>
+      <div class="info-box">
+        <h3>0–100 km/h</h3>
+        <p>2.4 sec</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="contact container">
+    <h2 class="section-title">Contact Us</h2>
+    <form id="contactForm">
+      <input type="text" id="name" placeholder="Your Name" required>
+      <input type="email" id="email" placeholder="Your Email" required>
+      <textarea id="message" placeholder="Your Message" required></textarea>
+      <button type="submit">Send Message</button>
+    </form>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <p>© 2025 SportCars | Designed by Vokhidov</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
